@@ -1,0 +1,14 @@
+# Local tools and operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+*.log
+
+# Local development
+node_modules/
+.env
+.env.*
+!.env.example
