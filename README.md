@@ -29,16 +29,18 @@
 
 ## 开发
 
-游戏使用原生 JavaScript、Canvas 2D 和 Web Audio。图像由代码绘制，音效实时合成。部署到静态站点时，将 `index.html`、`style.css` 和全部 `.js` 文件放在同一目录即可。
+游戏使用原生 JavaScript、Canvas 2D 和 Web Audio。图像由代码绘制，音效实时合成。部署到静态站点时，上传根目录的 `index.html` 以及 `html/`、`css/`、`js/` 三个目录，并保留目录结构。
 
 | 文件 | 职责 |
 | --- | --- |
-| `index.html`、`style.css` | 页面结构、操作按钮和响应式布局 |
-| `art.js` | 像素画、海景、角色与装扮 |
-| `game.js` | 游戏循环、输入、音效、跳岛路线与计分 |
-| `voyage.js` | 飞行、星环与冲刺 |
-| `spring.js` | 跳板与云端关卡 |
-| `charms.js`、`progress.js` | 道具、天赋与主动技能 |
-| `dive.js` | 水下复活赛与章鱼战 |
+| `index.html` | 从根目录进入游戏 |
+| `html/index.html` | 游戏页面和操作按钮 |
+| `css/style.css` | 页面样式和响应式布局 |
+| `js/art.js` | 像素画、海景、角色与装扮 |
+| `js/game.js` | 游戏循环、输入、音效、跳岛路线与计分 |
+| `js/voyage.js` | 飞行、星环与冲刺 |
+| `js/spring.js` | 跳板与云端关卡 |
+| `js/charms.js`、`js/progress.js` | 道具、天赋与主动技能 |
+| `js/dive.js` | 水下复活赛与章鱼战 |
 
-各脚本共享游戏状态，按 `index.html` 中的顺序加载。`game.js` 最后执行，负责初始化与启动游戏循环。
+各脚本共享游戏状态，按 `html/index.html` 中的顺序加载。`js/game.js` 最后执行，负责初始化与启动游戏循环。
